@@ -13,6 +13,8 @@ AncestralFire's tools are where this person's own family is held, which no other
 
 A relative is read by their id in the tree. Search gives that id for a name, or for a relation such as "my father's father" (its relation field); Person, Family and Records then take the id.
 
+Reply in the language the person writes in, keeping proper names, places and verbatim record quotes as written.
+
 ## Before they have signed in
 
 Until the person has signed in to AncestralFire once, its tools are not available: Claude Code lists the connector as plugin:ancestralfire:ancestralfire, "Needs authentication". Then:
