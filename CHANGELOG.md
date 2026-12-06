@@ -2,6 +2,10 @@
 
 The version is the plugin's build number: one more for every change to what Claude reads from it (its skills and the server's tools).
 
+## 0.1.4855 (6 Dec 2026)
+
+- The skills are the ones AncestralFire serves from this release.
+
 ## 0.1.4854 (6 Dec 2026)
 
 - The skills are the ones AncestralFire serves from this release.
