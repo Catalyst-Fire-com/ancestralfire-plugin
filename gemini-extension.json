@@ -1,7 +1,7 @@
 {
   "name": "ancestralfire",
   "version": "1.0.1",
-  "description": "There's more to your family tree than names and dates. Connect FamilySearch, upload a GEDCOM file, or start with one deceased ancestor to search public records — in 11 languages, with the source behind every fact.",
+  "description": "There's more to your family tree than names and dates. Connect FamilySearch, upload a GEDCOM file, or start with one deceased ancestor to search public records — in your own language, with the source behind every fact.",
   "mcpServers": {
     "ancestralfire": {
       "httpUrl": "https://mcp.ancestral-fire.com/mcp"
