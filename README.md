@@ -23,7 +23,7 @@ In Claude Code the answers come as text; the fan, the map and the person cards d
 ## Getting started
 
 1. Sign in to AncestralFire when Claude asks. Then start your tree: tell Claude about a grandparent or great-grandparent who has passed away (a name and about when), sign in to FamilySearch, or bring a family-tree file.
-2. Searching and understanding your family tree is free: bring your family in, get a summary of your tree, run a read-only Tree Check of what is missing or inconsistent, and download your own GEDCOM 7 file anytime across 20 languages.
+2. Bringing your family in, your family summary, and downloading your own GEDCOM 7 file anytime are free across 20 languages. Full AI research, person life stories, historical migration maps, and full Tree Check come with a subscription (`https://ancestral-fire.com/pricing`).
 
 ## Where your data goes
 
