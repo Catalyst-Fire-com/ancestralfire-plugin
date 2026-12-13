@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "ancestralfire",
   "displayName": "AncestralFire",
-  "version": "0.1.4860",
-  "description": "There's more to your family tree than names and dates. Genealogy and family history with Claude: bring your family in free, from FamilySearch or a GEDCOM file, then get to know your ancestors: their lives, places and stories, and the sources behind them. Press Add, then Connect, then open a new chat and ask: \"Who's in my family?\"",
+  "version": "0.1.4861",
+  "description": "There's more to your family tree than names and dates. Genealogy and family history with Claude: start free right in chat by naming 1–2 grandparents (zero external accounts needed), or bring a GEDCOM file or optional FamilySearch tree, then get to know your ancestors: their lives, places, stories, and primary historical records. Press Add, then Connect, then open a new chat and ask about a grandparent or \"Who's in my family?\"",
   "author": {
     "name": "AncestralFire",
     "url": "https://ancestral-fire.com",
