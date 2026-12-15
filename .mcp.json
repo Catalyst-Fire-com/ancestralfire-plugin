@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "ancestralfire": {
+    "AncestralFire": {
       "type": "http",
       "url": "https://mcp.ancestral-fire.com/mcp"
     }

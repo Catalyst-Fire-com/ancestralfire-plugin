@@ -19,7 +19,7 @@ jobs:
       - run: npx -y @anthropic-ai/claude-code plugin validate --strict .
       - name: The MCP server answers
         run: |
-          url=$(node -e 'console.log(require("./.mcp.json").mcpServers.ancestralfire.url)')
+          url=$(node -e 'console.log(require("./.mcp.json").mcpServers.AncestralFire.url)')
           code=$(curl -s --max-time 20 -o /dev/null -w '%{http_code}' -X POST -H 'Content-Type: application/json' -d '{}' "$url")
           echo "$url answered $code"
           case "$code" in 404|410|000) exit 1;; esac
